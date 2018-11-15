@@ -1,10 +1,10 @@
 
-**Animate.js** - Jordan
+**[Animate.js](https://github.com/TriHardStudios/TSA-Software-2018/blob/master/animate.js)** - Jordan
 variable Animate
 
 .
 
-**Initial.js** - Initializes most variables, then loads in any saved shape data or creates 2 preset squares
+**[Initial.js](https://github.com/TriHardStudios/TSA-Software-2018/blob/master/initial.js)** - Initializes most variables, then loads in any saved shape data or creates 2 preset squares
 
 ---All variables---
 
