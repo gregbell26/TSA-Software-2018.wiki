@@ -1,10 +1,10 @@
 
-Animate.js - Jordan
+**Animate.js** - Jordan
 variable Animate
 
 .
 
-Initial.js - Initializes most variables, then loads in any saved shape data or creates 2 preset squares
+**Initial.js** - Initializes most variables, then loads in any saved shape data or creates 2 preset squares
 
 All variables
 
