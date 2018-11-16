@@ -1,6 +1,7 @@
 
 **[Animate.js](https://github.com/TriHardStudios/TSA-Software-2018/blob/master/animate.js)** - Jordan
-variable Animate
+
+Animate class
 
 .
 
